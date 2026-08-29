@@ -28,6 +28,7 @@
 
 ## General AI
 
+- [Agent QA](https://github.com/vostride/agent-qa) - A framework for authoring and running natural-language regression tests for web and mobile applications with reviewable run evidence.
 - [TensorFlow](https://www.tensorflow.org/) - An open-source platform for machine learning, providing a comprehensive ecosystem of tools.
 - [PyTorch](https://pytorch.org/) - An open-source deep learning framework that provides a flexible and dynamic computation graph.
 - [Scikit-learn](https://scikit-learn.org/stable/) - A Python library for machine learning, featuring various classification, regression, and clustering algorithms.
